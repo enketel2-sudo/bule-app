@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Privacy Policy - bule</title>
+    <style>
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; padding: 20px; line-height: 1.6; max-width: 800px; margin: auto; color: #333; }
+        h1 { color: #2196F3; border-bottom: 2px solid #2196F3; padding-bottom: 10px; }
+        h2 { color: #1976D2; margin-top: 30px; border-bottom: 1px solid #eee; }
+        .date { color: #666; font-style: italic; }
+        ul { padding-left: 20px; }
+        li { margin-bottom: 10px; }
+        a { color: #2196F3; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        hr { border: 0; border-top: 1px solid #eee; margin: 20px 0; }
+    </style>
+</head>
+<body>
+    <h1>Privacy Policy for bule</h1>
+    <p class="date">Last Updated: 2025-11-24</p>
+    
+    <p><strong>getsh</strong> ("we," "us," or "our") built the <strong>bule</strong> app as a Free app. This SERVICE is provided by <strong>getsh</strong> at no cost and is intended for use as is. This page is used to inform visitors regarding our policies with the collection, use, and disclosure of Personal Information.</p>
+
+    <hr>
+
+    <h2>1. Information Collection and Use</h2>
+    <p>For a better experience, while using our Service, we may require you to provide us with certain personally identifiable information. The information that we request will be retained by us and used as described in this privacy policy.</p>
+    <p>The app uses third-party services that may collect information used to identify you. Links to the privacy policies of these providers:</p>
+    <ul>
+        <li><a href="https://www.google.com/policies/privacy/">Google Play Services</a></li>
+        <li><a href="https://support.google.com/admob/answer/6128543?hl=en">AdMob</a></li>
+        <li><a href="https://firebase.google.com/policies/analytics">Google Analytics for Firebase</a></li>
+    </ul>
+
+    <h2>2. Log Data</h2>
+    <p>In the event of an error in the app, we collect data and information (through third-party products) on your phone called <strong>Log Data</strong>. This may include:</p>
+    <ul>
+        <li>Your device Internet Protocol (“IP”) address</li>
+        <li>Device name and Operating System (OS) version</li>
+        <li>The configuration of the app when utilizing our Service</li>
+        <li>The time and date of your use, and other statistics.</li>
+    </ul>
+
+    <h2>3. Cookies</h2>
+    <p>Cookies are small data files used as anonymous unique identifiers. This app does not use these “cookies” explicitly. However, the app may use third-party code and libraries that use “cookies” to collect information and improve their services. You have the option to accept or refuse these cookies in your device settings.</p>
+
+    <h2>4. Data Retention and Deletion</h2>
+    <p>We retain Personal Information only for as long as necessary to provide the Service.</p>
+    <ul>
+        <li><strong>User Request:</strong> You may request the deletion of your data at any time by contacting us at the email provided below.</li>
+        <li><strong>Automatic Deletion:</strong> Log data is typically deleted or anonymized within 60 days of collection unless required for legal reasons.</li>
+    </ul>
+
+    <h2>5. Your Rights (GDPR/CCPA)</h2>
+    <p>Depending on your location, you may have the following rights: Access, Correction, Erasure, and the right to object to processing of your personal data.</p>
+
+    <h2>6. Security</h2>
+    <p>We use commercially acceptable means of protecting your Personal Information. However, no method of transmission over the internet or electronic storage is 100% secure, and we cannot guarantee its absolute security.</p>
+
+    <h2>7. Children’s Privacy</h2>
+    <p>Our Service does not address anyone under the age of 13. We do not knowingly collect information from children under 13. If we discover a child under 13 has provided personal information, we delete it immediately.</p>
+
+    <h2>8. Contact Us</h2>
+    <p>If you have questions or suggestions, contact us:</p>
+    <ul>
+        <li><strong>Developer:</strong> getsh</li>
+        <li><strong>Email:</strong> <a href="mailto:gechmac@gmail.com">gechmac@gmail.com</a></li>
+    </ul>
+</body>
+</html>
